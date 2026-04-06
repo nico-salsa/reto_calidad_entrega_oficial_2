@@ -1,0 +1,30 @@
+{
+  "profile": "load-basic",
+  "generatedAt": "2026-04-06T10:06:43.981Z",
+  "metrics": {
+    "httpReqs": 22,
+    "iterations": 14,
+    "checksRatePercent": 100,
+    "httpReqFailedRatePercent": 0,
+    "httpReqDurationMs": {
+      "avg": 583.31,
+      "p90": 935.51,
+      "p95": 1031.33,
+      "max": 1044.75
+    },
+    "dataReceivedBytes": 90018,
+    "dataSentBytes": 7092,
+    "vusMax": 3
+  },
+  "thresholds": {
+    "http_req_failed": {
+      "rate<0.01": true
+    },
+    "checks": {
+      "rate>0.99": true
+    },
+    "http_req_duration": {
+      "p(95)<3000": true
+    }
+  }
+}
